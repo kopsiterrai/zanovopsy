@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-05-04 14:24">
+  <shop>
+    <name>Психологическая практика Ольги Пешковой</name>
+    <company>Психологическая практика Ольги Пешковой</company>
+    <url>https://www.zanovopsy.ru</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Психологические услуги</category>
+      <category id="2" parentId="1">Консультация психолога</category>
+    </categories>
+
+    <!-- Блок с данными о врачах -->
+    <doctors>
+      <doctor id="d1">
+        <name>Пешкова Ольга Александровна</name>
+        <url>https://www.zanovopsy.ru/obo_mne</url>
+        <photo>https://www.zanovopsy.ru/images/logo.png</photo>
+        <specialization>клинический психолог, когнитивно-поведенческий терапевт</specialization>
+        <description>Клинический психолог, когнитивно-поведенческий терапевт. Член Ассоциации когнитивно-поведенческой психотерапии. Образование: СПбГУ, клиническая психология. В практике с 2013 года. Работает с тревогой, депрессией, стрессом, кризисами, эмоциональной неустойчивостью, трудностями в отношениях, профессиональным выгоранием.</description>
+        <education>Санкт-Петербургский государственный университет, клиническая психология (2010). Ассоциация когнитивно-поведенческой психотерапии, повышение квалификации (2017).</education>
+        <experience>С 2013 года</experience>
+      </doctor>
+    </doctors>
+
+    <!-- Блок с данными о клиниках -->
+    <clinics>
+      <clinic id="c1">
+        <name>Психологический центр "На Петропавловской" (Психологическая практика Ольги Пешковой)</name>
+        <url>https://www.zanovopsy.ru</url>
+        <address>г. Санкт-Петербург, ул. Петропавловская, д. 6</address>
+        <phone>+7 (964) 367-17-17</phone>
+        <workHours>По предварительной записи</workHours>
+      </clinic>
+    </clinics>
+
+    <!-- Блок с описанием услуг -->
+    <services>
+      <service id="s1" doctorId="d1">
+        <name>Очная индивидуальная консультация психолога</name>
+        <description>Индивидуальное очное консультирование в психологическом центре. Работа с тревогой, депрессией, стрессом, кризисами на основе когнитивно-поведенческой терапии (КПТ).</description>
+      </service>
+      <service id="s2" doctorId="d1">
+        <name>Онлайн-консультация психолога</name>
+        <description>Консультация психолога онлайн. Подходит для тревожных клиентов, первичного приема, иногородних. Используется метод КПТ.</description>
+      </service>
+      <service id="s3" doctorId="d1">
+        <name>Кризисное психологическое вмешательство</name>
+        <description>Экстренная психологическая помощь после травмирующего события. Краткосрочное интенсивное вмешательство, сессии от 2 часов.</description>
+      </service>
+    </services>
+
+    <!-- Блок с товарными предложениями (связка врач-клиника-услуга) -->
+    <offers>
+      <offer id="offer1" available="true">
+        <doctorId>d1</doctorId>
+        <clinicId>c1</clinicId>
+        <serviceId>s1</serviceId>
+        <url>https://www.zanovopsy.ru/konsultaciya</url>
+        <price>5000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <name>Очная консультация психолога (КПТ) в Санкт-Петербурге</name>
+        <description>Очная консультация длительностью 60 минут в психологическом центре на Петроградской. Метод - когнитивно-поведенческая терапия.</description>
+        <param name="Длительность">60 минут</param>
+        <param name="Формат">Очная встреча</param>
+      </offer>
+      <offer id="offer2" available="true">
+        <doctorId>d1</doctorId>
+        <clinicId>c1</clinicId>
+        <serviceId>s2</serviceId>
+        <url>https://www.zanovopsy.ru/konsultaciya</url>
+        <price>3500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <name>Онлайн-консультация психолога (КПТ)</name>
+        <description>Консультация психолога онлайн, 60 минут. Проводится с помощью средств связи. Метод - когнитивно-поведенческая терапия.</description>
+        <param name="Длительность">60 минут</param>
+        <param name="Формат">Онлайн</param>
+      </offer>
+      <offer id="offer3" available="true">
+        <doctorId>d1</doctorId>
+        <clinicId>c1</clinicId>
+        <serviceId>s3</serviceId>
+        <url>https://www.zanovopsy.ru/konsultaciya</url>
+        <price>6000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>2</categoryId>
+        <name>Кризисное психологическое вмешательство</name>
+        <description>Экстренная психологическая помощь. Сессия длится от 120 минут. Краткосрочное интенсивное вмешательство.</description>
+        <param name="Длительность">От 120 минут</param>
+        <param name="Формат">Кризисная помощь</param>
+        <param name="Тип">Экстренная</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
